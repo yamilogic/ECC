@@ -24,6 +24,8 @@ from . import pack as pack_mod
 from . import provenance
 from . import workflow as workflow_mod
 
+import utils.transport
+import utils.session
 EXIT_OK = 0
 EXIT_INVALID = 1
 EXIT_FAIL_CLOSED = 2
